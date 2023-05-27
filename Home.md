@@ -25,6 +25,6 @@ Welcome to the naverWeather wiki!
 
 
 # 참고 오픈소스
- [네이버 날씨 크롤링](https://github.com/norangLemon/naverWeather)
+ * [네이버 날씨 크롤링](https://github.com/norangLemon/naverWeather)
 
- [네이버 검색 API](https://developers.naver.com/products/service-api/search/search.md)
+ * [네이버 검색 API](https://developers.naver.com/products/service-api/search/search.md)
